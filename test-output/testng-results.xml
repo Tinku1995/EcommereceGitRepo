@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-04T04:07:15 IST" name="Suite" finished-at="2026-05-04T04:07:39 IST" duration-ms="23524">
+    <groups>
+      <group name="smoke">
+        <method signature="ErrorValidationTest.validateUserLogin()[pri:0, instance:Krushak.EcommerceDemo.ErrorValidationTest@15a04efb]" name="validateUserLogin" class="Krushak.EcommerceDemo.ErrorValidationTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-05-04T04:07:15 IST" name="Submit Order Test" finished-at="2026-05-04T04:07:39 IST" duration-ms="23524">
+      <class name="Krushak.EcommerceDemo.SubmitOrder">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Krushak.EcommerceDemo.SubmitOrder@3e2055d6]" started-at="2026-05-04T04:07:16 IST" name="launchApplication" finished-at="2026-05-04T04:07:24 IST" duration-ms="7454" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrderTest(java.util.HashMap)[pri:0, instance:Krushak.EcommerceDemo.SubmitOrder@3e2055d6]" started-at="2026-05-04T04:07:24 IST" name="submitOrderTest" data-provider="getData" finished-at="2026-05-04T04:07:29 IST" duration-ms="5068" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Krushak@12345, username=krushak@mailinator.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrderTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Krushak.EcommerceDemo.SubmitOrder@3e2055d6]" started-at="2026-05-04T04:07:29 IST" name="tearDown" finished-at="2026-05-04T04:07:29 IST" duration-ms="451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Krushak.EcommerceDemo.SubmitOrder@3e2055d6]" started-at="2026-05-04T04:07:29 IST" name="launchApplication" finished-at="2026-05-04T04:07:33 IST" duration-ms="3776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrderTest(java.util.HashMap)[pri:0, instance:Krushak.EcommerceDemo.SubmitOrder@3e2055d6]" started-at="2026-05-04T04:07:33 IST" name="submitOrderTest" data-provider="getData" finished-at="2026-05-04T04:07:38 IST" duration-ms="5450" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Krushak@12345, username=krushak.ingle@mailinator.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrderTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Krushak.EcommerceDemo.SubmitOrder@3e2055d6]" started-at="2026-05-04T04:07:38 IST" name="tearDown" finished-at="2026-05-04T04:07:39 IST" duration-ms="455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Krushak.EcommerceDemo.SubmitOrder -->
+    </test> <!-- Submit Order Test -->
+  </suite> <!-- Suite -->
+</testng-results>
